@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С 8 марта, мамочка! 🎉</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="spring-bg">
+        <div class="flower flower1">🌷</div>
+        <div class="flower flower2">🌼</div>
+        <div class="flower flower3">🌸</div>
+        <div class="flower flower4">🌺</div>
+        <div class="flower flower5">🌹</div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1 class="main-title">🌷 С 8 марта, мамочка! 🌷</h1>
+            <p class="sub-title">От твоего сына Тимофея ❤️</p>
+        </header>
+
+        <!-- Блок с гифкой -->
+        <div class="gif-container">
+            <img src="2.gif" alt="Весенняя гифка" class="gif-image" id="celebrateGif">
+        </div>
+
+        <!-- Интерактивная открытка -->
+        <div class="card">
+            <p id="greetingMessage" class="greeting">Самая лучшая мама на свете!</p>
+            <button class="magic-button" id="magicBtn">Нажми для волшебства ✨</button>
+            <div id="surpriseBox" class="surprise hidden">
+                <p>🌸 Пусть каждый день дарит радость! 🌸</p>
+                <p>💐 Здоровья, счастья и весеннего настроения! 💐</p>
+            </div>
+        </div>
+
+        <!-- Мини-игра "Собери букет" -->
+        <div class="game-section">
+            <h2 class="game-title">🎮 Собери букет для мамы 🎮</h2>
+            <p class="game-instruction">Кликай по цветочкам, чтобы собрать их в букет:</p>
+            <div class="flower-game-area" id="gameArea">
+                <!-- Цветы будут создаваться скриптом -->
+            </div>
+            <div class="game-result">
+                <p>Собрано цветов: <span id="score">0</span> / 5</p>
+                <div id="bouquetMessage" class="bouquet-message"></div>
+            </div>
+            <button class="reset-button" id="resetGameBtn">🔄 Начать заново</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>❤️ Твой любящий сын, Тимофей ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
